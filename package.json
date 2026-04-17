@@ -1,0 +1,10 @@
+{
+  "name": "claridad-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page · Claridad Odonto — analítica para odontología APS",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  }
+}
